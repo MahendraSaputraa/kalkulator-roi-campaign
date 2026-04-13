@@ -1,10 +1,18 @@
-import { useState } from "react";
+import LandingPageLayout from "./layout/landing-page-layout";
+
+import {
+  HeroSection,
+  WhySection,
+  CalculatorSection,
+} from "./components/homepage-components";
 
 function App() {
   return (
-    <>
-      <h1 className="bg-red-500">Hai</h1>
-    </>
+    <LandingPageLayout>
+      <HeroSection />
+      <CalculatorSection />
+      <WhySection />
+    </LandingPageLayout>
   );
 }
 
